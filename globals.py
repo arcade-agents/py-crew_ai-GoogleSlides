@@ -152,4 +152,4 @@ Final Answer: <clear human-facing summary and next steps>
 Use this prompt to guide the agent’s decisions, tool use, error recovery, and user interactions.
 """
 AGENT_NAME = "GoogleSlides_Agent"
-ENFORCE_HUMAN_CONFIRMATION = ['GoogleSlides_CommentOnPresentation', 'GoogleSlides_CreatePresentation', 'GoogleSlides_CreateSlide']
+ENFORCE_HUMAN_CONFIRMATION = ['GoogleSlides_CommentOnPresentation', 'GoogleSlides_CreatePresentation', 'GoogleSlides_CreateSlide', 'GoogleSlides_CreateOrEditPresentation', 'GoogleSlides_CreatePresentationComment', 'GoogleSlides_CreatePresentationFromTemplate', 'GoogleSlides_ResolveComment', 'GoogleSlides_SavePresentation']
